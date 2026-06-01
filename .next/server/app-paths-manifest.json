@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/login/page": "app/login/page.js",
+  "/maid/home/page": "app/maid/home/page.js",
+  "/maid/scan/page": "app/maid/scan/page.js",
+  "/maid/history/page": "app/maid/history/page.js",
+  "/student/home/page": "app/student/home/page.js",
+  "/student/game/page": "app/student/game/page.js"
+}
